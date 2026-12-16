@@ -8,12 +8,13 @@
 <meta name="description" content="Explore 30 nebulae, star clusters and galaxies with real Hubble and James Webb Space Telescope images and a narrated story at every stop.">
 <link rel="icon" href="mark.svg">
 <link rel="preload" href="fonts/dm.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script defer src="objects.js"></script>
-<script defer src="app.js"></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="objects.js?v=2"></script>
+<script defer src="app.js?v=2"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="read" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 8h10M7 12h10M7 16h6"/></symbol>
 <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
 <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
 <symbol id="collapse" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4M4 15h5v5m6 0v-5h5"/></symbol>
@@ -52,6 +53,7 @@
 <button class="pill" id="listen"><svg><use href="#play"/></svg><span>Play narration</span></button>
 <div id="sound"><div id="wave"></div><input type="range" id="seek" aria-label="Narration position" min="0" max="100" step=".1" value="0"></div>
 <time id="time"></time>
+<button id="readAlong" aria-label="Read full transcript" title="Read full transcript" aria-haspopup="dialog"><svg><use href="#read"/></svg></button>
 <audio id="audio" preload="metadata"></audio>
 </div>
 <span id="feedback" role="status"></span>
@@ -70,6 +72,11 @@
 <div id="rail"></div>
 <button class="arrow outline" id="forward" aria-label="Next object"><svg><use href="#next"/></svg></button>
 </nav>
+<dialog id="transcript" aria-labelledby="transcriptTitle">
+<div class="dialoghead"><div><div class="eyebrow">Narration transcript</div><h2 id="transcriptTitle"></h2></div><button class="close" aria-label="Close transcript"><svg><use href="#close"/></svg></button></div>
+<div id="scriptText" tabindex="0"></div>
+<div id="scriptPlayer"><button id="scriptPlay" aria-label="Play narration"><svg><use href="#play"/></svg></button><input id="scriptSeek" type="range" aria-label="Transcript audio position" min="0" max="100" step=".1" value="0"><time id="scriptClock"></time></div>
+</dialog>
 <dialog id="catalog"><div class="dialoghead"><h2>All objects <small>30</small></h2><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button></div>
 <input id="search" type="search" placeholder="Search by name, type or story" aria-label="Search objects">
 <div id="results"></div></dialog>

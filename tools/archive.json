@@ -15,7 +15,7 @@
         "date": "12 July 2022"
       }
     ],
-    "reading": null
+    "reading": "https://science.nasa.gov/asset/webb/webbs-diffraction-spikes/"
   },
   {
     "name": "Pillars of Creation",
@@ -123,7 +123,7 @@
         "date": "20 June 2024"
       }
     ],
-    "reading": null
+    "reading": "https://science.nasa.gov/svs/tour-of-the-serpens-nebula/"
   },
   {
     "name": "Westerlund 2",
@@ -177,7 +177,7 @@
         "date": "17 December 2013"
       }
     ],
-    "reading": null
+    "reading": "https://science.nasa.gov/asset/hubble/cepheid-variable-star-rs-puppis/"
   },
   {
     "name": "V838 Monocerotis",
@@ -222,7 +222,7 @@
         "date": "21 August 2023"
       }
     ],
-    "reading": null
+    "reading": "https://esawebb.org/images/weic2320b/"
   },
   {
     "name": "Butterfly Nebula",
@@ -240,7 +240,7 @@
         "date": "9 September 2009"
       }
     ],
-    "reading": null
+    "reading": "https://esahubble.org/news/heic0407/"
   },
   {
     "name": "Southern Ring",
@@ -384,7 +384,7 @@
         "date": "9 March 2024"
       }
     ],
-    "reading": null
+    "reading": "https://esawebb.org/news/weic2407/"
   },
   {
     "name": "Whirlpool Galaxy",
@@ -447,7 +447,7 @@
         "date": "2 October 2004"
       }
     ],
-    "reading": null
+    "reading": "https://science.nasa.gov/asset/hubble/sombrero-galaxy/"
   },
   {
     "name": "Cigar Galaxy",
@@ -483,7 +483,7 @@
         "date": "16 June 2011"
       }
     ],
-    "reading": null
+    "reading": "https://science.nasa.gov/asset/hubble/active-galaxy-centaurus-a/"
   },
   {
     "name": "Antennae Galaxies",
@@ -501,7 +501,7 @@
         "date": "11 November 2013"
       }
     ],
-    "reading": null
+    "reading": "https://science.nasa.gov/missions/hubble/antennae-galaxies/"
   },
   {
     "name": "Penguin and Egg",
@@ -564,7 +564,7 @@
         "date": "24 July 2008"
       }
     ],
-    "reading": null
+    "reading": "https://science.nasa.gov/missions/hubble/hubble-views-distant-galaxies-through-a-cosmic-lens/"
   },
   {
     "name": "MACS J0416",

@@ -15,7 +15,7 @@ const objects = [
         "date": "12 July 2022"
       }
     ],
-    "reading": null,
+    "reading": "https://science.nasa.gov/asset/webb/webbs-diffraction-spikes/",
     "kind": "Star nursery",
     "title": "Mountains carved by starlight",
     "story": [
@@ -23,7 +23,11 @@ const objects = [
       "The sculptors are just out of frame. Fierce winds and ultraviolet light from young stars are eating away at the cloud, uncovering hundreds of stars that were hidden inside."
     ],
     "alt": "A golden wall of gas rises into a blue, star-filled sky. Look for the narrow jets shooting out of the ridge.",
-    "duration": 22.525333
+    "narration": [
+      "Let’s go hunting for one of the youngest residents. Open the full picture and run your eyes along the jagged skyline. See if you can spot a thin finger of material reaching out above a peak. Some of those little streaks are jets from stars that are still gathering the gas they need to grow.",
+      "Now look at the biggest, brightest points of light. Many have long, straight spikes. Those spikes tell you something about the telescope itself. Light spreads out as it passes the edges of Webb’s mirrors and the supports that hold its smaller mirror in place. The stars would look round up close. So in one photograph you can pick out the work of two very different sculptors. Young stars shaped the cliffs, and a telescope a million miles from Earth gave the starlight its spikes."
+    ],
+    "duration": 66.741333
   },
   {
     "name": "Pillars of Creation",
@@ -58,7 +62,11 @@ const objects = [
       "Inside the densest knots, gravity is pulling gas together to make new stars. Meanwhile, powerful winds from nearby stars are steadily wearing the pillars away."
     ],
     "alt": "Three tall fingers of dust in the Eagle Nebula. Hubble shows their dark silhouettes, while Webb reveals stars through the dust.",
-    "duration": 23.208
+    "narration": [
+      "Look at the very tips of the pillars. Some have little red patches, especially in Webb’s picture. Young stars can send out narrow streams of material. When a stream plows into the gas around it, the impact makes the gas glow. That gives astronomers a way to spot a star at work even when the star itself is tucked out of sight.",
+      "Now try a little experiment. Pick one crooked edge in Hubble’s picture and find it again in Webb’s. Which dark patches have become transparent, and which are still stubbornly dark? The thickest pockets of dust can block even infrared light. That’s one reason astronomers want both pictures. The places where the two views disagree tell us something about how much material lies between us and the stars behind it."
+    ],
+    "duration": 68.618667
   },
   {
     "name": "Lynds 483",
@@ -84,7 +92,11 @@ const objects = [
       "Those outbursts arrive in spurts. A faster blast can catch an earlier one and crumple the gas into the tangled folds you see here."
     ],
     "alt": "Two ragged fans of orange and blue light meet at a dark central band.",
-    "duration": 21.138667
+    "narration": [
+      "Imagine trying to figure out the order of a series of fireworks from a single photograph. You might look at which trails cross, where the sparks are brightest, and how far each burst has traveled. That’s a little like the puzzle astronomers face here. Look for a bright orange curve that seems to run straight into a much paler thread.",
+      "And here’s a neat trick. The stars at the center are hidden, but some of their light gets out through openings carved by the outflows. It bounces off dust and lights up the walls of those openings. So the very same stars that are making this elaborate shape are also helping us see it. What looks like an hourglass is really a record of two stars growing up together, one messy outburst at a time."
+    ],
+    "duration": 64.309333
   },
   {
     "name": "Orion Nebula",
@@ -110,7 +122,11 @@ const objects = [
       "Look toward the bright center. Four heavyweight stars there form a little trapezoid. Their ultraviolet light is hollowing out a cavern in the gas around them."
     ],
     "alt": "A brilliant white core glows through a cavern of blue, peach and rust-colored gas.",
-    "duration": 20.434667
+    "narration": [
+      "There’s another story unfolding in the shadows around those four bright stars. Some of the little stars nearby are surrounded by flat, spinning disks of gas and dust. Imagine looking down on a record turning on a turntable, with a young sun right where the hole would be.",
+      "Inside a disk, little grains can bump into each other and stick. Given enough time, some of that material may grow into planets. But the clock is ticking. Radiation from the big stars can heat the gas and drive it away. That makes Orion a wonderful place to ask a surprisingly personal question. How much time did our own Sun have to build its family of planets? The ingredients that went into Earth once circled a very young star in a disk like these."
+    ],
+    "duration": 64.266667
   },
   {
     "name": "Horsehead Nebula",
@@ -145,7 +161,11 @@ const objects = [
       "Both telescopes used infrared light here. It lets us peek through dust that usually makes the horse look like a solid black silhouette."
     ],
     "alt": "Hubble frames the horse’s neck and head. Webb resolves the curling, backlit rim along its upper edge.",
-    "duration": 19.730667
+    "narration": [
+      "Take a closer look at the boundary between the bright haze and the darker cloud. That’s where light from nearby stars is changing the material in front of it. The exposed gas heats up and escapes. Denser patches hang on longer, so the edge turns into a wonderful jumble of ridges and tiny pillars.",
+      "Now imagine holding your hand up in front of a lamp. Your fingers make a silhouette because light from behind them can’t reach your eyes. In ordinary visible light, something similar gives the Horsehead its famous outline against glowing gas. With these infrared views we can study the material doing the blocking. We can even pick out distant galaxies beyond it. A cloud that once looked like a blank patch in the sky turns out to be full of detail."
+    ],
+    "duration": 64.373333
   },
   {
     "name": "Serpens Nebula",
@@ -163,7 +183,7 @@ const objects = [
         "date": "20 June 2024"
       }
     ],
-    "reading": null,
+    "reading": "https://science.nasa.gov/svs/tour-of-the-serpens-nebula/",
     "kind": "Star nursery",
     "title": "Why do the jets line up?",
     "story": [
@@ -171,7 +191,11 @@ const objects = [
       "Here’s the surprise. Several jets point almost the same way. That’s a clue that these stars kept a shared sense of direction as their parent cloud collapsed."
     ],
     "alt": "Red streaks cut through a blue reflection nebula threaded with dark dust.",
-    "duration": 21.458667
+    "narration": [
+      "Here’s a way to picture what that means. Think of a figure skater pulling in their arms during a spin. As the skater gets narrower, the spin speeds up. Something similar happens when a huge, slowly turning cloud shrinks under its own gravity. Gas settles into spinning disks around the growing stars.",
+      "A jet usually shoots out along the axis of a disk, like a pencil poking through the center of a spinning coin. The disks themselves are hard to make out from here, but the jets give away which way they’re pointing. Try covering the red streaks with a few imaginary pencils. If several pencils lie nearly parallel, you’ve just spotted a family resemblance among stars that are still far too young to shine like our Sun."
+    ],
+    "duration": 65.141333
   },
   {
     "name": "Westerlund 2",
@@ -197,7 +221,11 @@ const objects = [
       "For a small star here, the neighbors matter. Radiation from the biggest stars can strip away some of the dusty material that might otherwise grow into planets."
     ],
     "alt": "A tight knot of blue-white stars lights up towering red and gold clouds.",
-    "duration": 22.504
+    "narration": [
+      "To work out what happens to those disks, astronomers used Hubble to follow the cluster for three years. They watched for little changes in brightness. Imagine a lump of dust in a disk making a trip around its star. Each time the lump passes in front of the star, a little of the light headed our way goes missing.",
+      "The team found telltale dips around stars farther from the blazing center. Close to the giants, those particular signals were missing. That gives us a clue about which neighborhoods might still have the ingredients for building big planets. So if you could choose a place in this picture to grow a new solar system, would you pick the dazzling downtown lights, or a quieter address out toward the edge?"
+    ],
+    "duration": 64.629333
   },
   {
     "name": "Bubble Nebula",
@@ -223,7 +251,11 @@ const objects = [
       "Why isn’t the star right in the middle? The gas is thicker on one side, so the bubble has a harder time expanding in that direction."
     ],
     "alt": "A thin round shell of blue gas presses against a knotted orange cloud.",
-    "duration": 20.349333
+    "narration": [
+      "Think about how you blow a soap bubble. Your breath presses against a thin film and pushes it outward. Out here, the star sends a stream of particles racing away in every direction. They run into cooler material that was already there and pile it up along the edge. The same star floods that shell with light, making the gas shine.",
+      "Here’s a little puzzle. If the bubble is round, why can we see such a sharp outline through a telescope? Try looking through the middle of a clear glass ball, then along its rim. At the edge, you’re looking through a much longer stretch of the shell. More glowing gas lines up along your view, turning a nearly transparent sphere into that beautiful bright circle."
+    ],
+    "duration": 61.834667
   },
   {
     "name": "RS Puppis",
@@ -241,7 +273,7 @@ const objects = [
         "date": "17 December 2013"
       }
     ],
-    "reading": null,
+    "reading": "https://science.nasa.gov/asset/hubble/cepheid-variable-star-rs-puppis/",
     "kind": "Variable star",
     "title": "A heartbeat made of light",
     "story": [
@@ -249,7 +281,11 @@ const objects = [
       "The surrounding dust gives the show an encore. Light bouncing off the dust takes a longer route to Earth, so we see each pulse echo through the cloud."
     ],
     "alt": "A brilliant star shines at the center of a rippling blue-gray veil of dust.",
-    "duration": 20.946667
+    "narration": [
+      "Imagine seeing two headlights on a dark road. One looks fainter. Is it farther away, or is it just a weaker lamp? Astronomers have the same problem with stars, and this particular kind of star gives them a way around it. It belongs to a family called the Cepheids.",
+      "The longer a Cepheid takes to complete a pulse, the more light it generally puts out. So, if you time the pulses, you can estimate the star’s true brightness. Compare that with how bright it looks from Earth and you can work out how far the light has come. In this case, the echoes in the dust give astronomers another way to check the distance. One flickering star comes with its own built-in measuring tape."
+    ],
+    "duration": 61.877333
   },
   {
     "name": "V838 Monocerotis",
@@ -275,7 +311,11 @@ const objects = [
       "Think of a flashlight sweeping across fog. Different patches of dust light up as the flash reaches them. The moving pattern tells us where the dust was hiding all along."
     ],
     "alt": "A red star sits inside a series of curling, illuminated dust clouds.",
-    "duration": 21.224
+    "narration": [
+      "Picture three seats in a theater. One is yours, one belongs to the star, and the third is a little grain of dust way off to the side. Light coming straight from the star takes the shortest path to you. A ray that stops by the dust and bounces your way has farther to go.",
+      "Move that grain to a different seat and the delay changes. Now fill the entire theater with dust. Every time Hubble came back for another picture, the light arriving at the telescope had taken a different collection of detours. That’s why the rings seemed to grow so quickly. Most of the dust was there long before the star flared up. We got to see it, layer by layer, thanks to a single burst of light."
+    ],
+    "duration": 62.56
   },
   {
     "name": "Ring Nebula",
@@ -302,7 +342,7 @@ const objects = [
         "date": "21 August 2023"
       }
     ],
-    "reading": null,
+    "reading": "https://esawebb.org/images/weic2320b/",
     "kind": "Planetary nebula",
     "title": "What shape is a ring in space?",
     "story": [
@@ -310,7 +350,11 @@ const objects = [
       "Switch to Webb and inspect the rim. That smooth-looking ring breaks up into thousands of tiny, dense clumps."
     ],
     "alt": "A blue-green oval glows inside a ragged outer ring. The two views reveal different layers of gas.",
-    "duration": 20.178667
+    "narration": [
+      "There are about twenty thousand of those clumps, and they’re loaded with hydrogen molecules. The gas inside the ring is much hotter. All of this came from a star that shed its outer layers as its fuel ran low. See if you can find the tiny point of light near the center. That’s the exposed heart of the star.",
+      "The real detective story is out beyond the bright rim. Astronomers found about ten faint, nested arcs there. What could have made such a regular pattern? One possibility is a second, much smaller star circling the first. Each trip around could have left a mark in the outgoing gas. Imagine figuring out that a companion might be there just by reading the ripples it left behind!"
+    ],
+    "duration": 62.218667
   },
   {
     "name": "Butterfly Nebula",
@@ -328,7 +372,7 @@ const objects = [
         "date": "9 September 2009"
       }
     ],
-    "reading": null,
+    "reading": "https://esahubble.org/news/heic0407/",
     "kind": "Planetary nebula",
     "title": "Wings faster than a rocket",
     "story": [
@@ -336,7 +380,11 @@ const objects = [
       "A dying star threw off its outer layers, leaving a hot core behind. Ultraviolet light from that core now makes the spreading wings glow."
     ],
     "alt": "Two enormous luminous wings fan out from a narrow lane of dark dust.",
-    "duration": 18.578667
+    "narration": [
+      "Look at the butterfly’s waist. A thick belt of dust circles the central star and hides it from view in this picture. With so much material crowded around the middle, escaping gas has an easier trip out in two opposite directions. That helps explain why we see wings instead of a ball.",
+      "Astronomers call this kind of object a planetary nebula. The name is a bit of history. Through early telescopes, some of these glowing clouds looked like the little round disks of distant planets. This one is a spectacular exception. Its star started out with around five times the mass of our Sun. Today, even the gas far out in those delicate wings can reach temperatures of nearly twenty thousand degrees Celsius. That’s quite a butterfly."
+    ],
+    "duration": 63.328
   },
   {
     "name": "Southern Ring",
@@ -362,7 +410,11 @@ const objects = [
       "Over thousands of years it shed at least eight layers of gas and dust. Light from its brighter companion streams out through gaps like sunbeams breaking through a cloud."
     ],
     "alt": "Thin rays of light pierce rippled orange shells around a bright teal center.",
-    "duration": 21.181333
+    "narration": [
+      "Try following one of those spokes all the way out from the center. You may find that a single line seems to cut straight across several different rings. That’s a lovely clue about what you’re seeing. The spoke is a path that light can travel along. The rings are actual material drifting away from the star. Two completely different things can overlap in a picture.",
+      "Now look at the way the rings wrinkle and wobble. As the two stars circle each other, the star shedding the gas keeps changing its position. Imagine a spinning garden sprinkler riding on a merry-go-round. Every spray starts from a slightly different place. The complicated pattern around this pair gives astronomers a way to study how the stars moved thousands of years before anyone thought to build a telescope."
+    ],
+    "duration": 67.36
   },
   {
     "name": "Crab Nebula",
@@ -397,7 +449,11 @@ const objects = [
       "At its heart is a city-sized neutron star spinning about 30 times a second. Every time its beam sweeps past Earth, our telescopes catch another pulse."
     ],
     "alt": "Fine filaments form a cage around a pale central glow. Webb traces warm dust and Hubble shows the glowing gas.",
-    "duration": 20.136
+    "narration": [
+      "Try the Webb view first. Look for delicate pink and purple fluff around the outer edges, especially toward the lower left. That color marks warm dust. Now move your eyes inward to the blue wisps. There’s a completely different source of light here. Electrons racing at nearly the speed of light spiral around magnetic field lines and give off a glow.",
+      "Switch to Hubble and see if you can find the same great loops of material. Different parts of the wreckage stand out at different wavelengths. By putting those clues together, astronomers can ask where the dust formed, how the magnetic field runs through the cloud, and how that tiny spinning star still manages to stir up a nebula so enormous that light takes years to get from one side to the other."
+    ],
+    "duration": 65.141333
   },
   {
     "name": "Cassiopeia A",
@@ -423,7 +479,11 @@ const objects = [
       "Zoom in on the orange and pink knots. They hold oxygen, sulfur, argon and neon that were once inside the star."
     ],
     "alt": "A broken shell of orange and pink knots surrounds a dark, nearly empty-looking center.",
-    "duration": 20.669333
+    "narration": [
+      "There’s a second event hiding in this picture, and it’s happening a long way from the main shell. Open the full frame and look down toward the lower right. See that smaller patch shaped a little like a loop? It’s easy to mistake it for a second explosion. In fact, we’re catching an echo of the first one.",
+      "The flash from the explosion raced ahead of the flying debris. When it reached a distant patch of dust, it warmed the grains. As they cooled, they gave off infrared light that Webb could detect. Think about the two journeys in that single photograph. Near the center, we see actual pieces of a star moving through space. Farther out, a flash of light has traveled ahead to announce their arrival, long before the pieces get there."
+    ],
+    "duration": 63.968
   },
   {
     "name": "Veil Nebula",
@@ -449,7 +509,11 @@ const objects = [
       "Hubble caught just a sliver of the shell. Where we see a thin sheet of glowing gas nearly edge-on, it looks like a bright thread stitched across the sky."
     ],
     "alt": "Blue and red filaments tangle into a long ribbon against a field of stars.",
-    "duration": 20.2
+    "narration": [
+      "Try tracing a bright strand until it splits into several fainter ones. Imagine crumpling a piece of clear wrapping film, then holding it up to the light. A single folded sheet can look like a whole bundle of separate ribbons, depending on where you stand. That’s one of the tricks behind the Veil’s extraordinary appearance.",
+      "And there’s a way to watch this ancient explosion in motion. Hubble has photographed parts of the Veil years apart. Line up the background stars in the two pictures and watch what happens to the wisps of gas. Even at a distance of thousands of light-years, the shock has moved far enough for astronomers to measure the change. Some of the most delicate lines in the night sky turn out to be the leading edge of a very fast-moving wave."
+    ],
+    "duration": 65.269333
   },
   {
     "name": "NGC 602",
@@ -475,7 +539,11 @@ const objects = [
       "That makes this place a wonderful experiment. Its ingredients are closer to what early stars had on hand, and we can watch how a new batch turns out."
     ],
     "alt": "Bright young stars fill an opening in a rugged landscape of dust and gas.",
-    "duration": 23.016
+    "narration": [
+      "Let’s turn away from the brightest stars for a moment. What if the most interesting objects in this picture are among the faintest? Webb has picked out candidates here for a very special kind of object called a brown dwarf. A brown dwarf can form when a pocket of gas collapses, much as a star does, but it ends up with too little mass to keep hydrogen fusion going in its core.",
+      "A young brown dwarf still has heat left over from forming, and that makes it glow in infrared light. That’s just the kind of glow Webb is built to catch. Finding possible examples all the way out in another galaxy gives astronomers a remarkable chance to test whether nature can make these little objects from a recipe quite different from the one in our neighborhood."
+    ],
+    "duration": 67.658667
   },
   {
     "name": "Tarantula Nebula",
@@ -510,7 +578,11 @@ const objects = [
       "Look for the bright blue stars in the opening. Their energy has pushed away much of the surrounding cloud. Some of the red points nearby are younger stars still wrapped in dust."
     ],
     "alt": "Webb shows a vast cavity bordered by curling dust. Hubble takes a closer look at the crowded stellar nursery.",
-    "duration": 21.736
+    "narration": [
+      "Here’s a treasure hunt for the full Webb image. Find the bright, spiky star just to the upper left of the main crowd of blue stars. Follow its longest upward spike. It points almost straight at a little bubble in the cloud. A handful of younger stars buried inside the dust are starting to clear out a space of their own.",
+      "Now compare that tiny bubble with the enormous opening in the middle. You may be looking at two different stages of the same process. Astronomers can go a step further by spreading the light out into a spectrum, a kind of detailed rainbow. The bright and dark lines in that rainbow reveal which ingredients are present. Those ingredients can help us work out how many generations of stars have already lived here and left something behind."
+    ],
+    "duration": 66.656
   },
   {
     "name": "NGC 604",
@@ -528,7 +600,7 @@ const objects = [
         "date": "9 March 2024"
       }
     ],
-    "reading": null,
+    "reading": "https://esawebb.org/news/weic2407/",
     "kind": "Star nursery",
     "title": "Reading a cloud by color",
     "story": [
@@ -536,7 +608,11 @@ const objects = [
       "Now look farther out. Deep red marks cooler hydrogen molecules, the raw material for another generation of stars. One picture shows star builders and their building supplies."
     ],
     "alt": "Luminous orange ridges curl around blue cavities in a star-forming region of the Triangulum Galaxy.",
-    "duration": 23.784
+    "narration": [
+      "Now find the biggest bubble, just to the right of the middle. The soft blue glow inside it comes from hydrogen gas. Light from the hottest stars carries enough energy to knock electrons loose from hydrogen atoms. When those electrons come back and settle into place, the gas gives off light at a very particular set of wavelengths.",
+      "Here’s what I love about that. Hydrogen in a laboratory here on Earth gives off exactly the same pattern of light. So even though this cloud is in another galaxy, we can recognize its ingredients by matching them to something we can measure right here at home. The telescope team chose the colors you see on the screen to help us tell those signals apart. Reading this picture is a lot like reading a map, only the landmarks are made of molecules and atoms."
+    ],
+    "duration": 71.370667
   },
   {
     "name": "Whirlpool Galaxy",
@@ -562,7 +638,11 @@ const objects = [
       "Now find the little galaxy perched at the end of an arm. Its gravity has helped shape the magnificent spiral we see today."
     ],
     "alt": "Two blue spiral arms dotted with pink regions curve toward a small golden companion.",
-    "duration": 20.498667
+    "narration": [
+      "Let’s take a shortcut across one arm instead of following it around. Start on the inside edge, where you can see a dark ribbon of dust. Slide your eye outward. First come little patches of pink, where young stars have lit up the gas around them. Farther across, look for clusters of brilliant blue stars that have emerged into the open.",
+      "You’ve just walked through several stages in the life of a star nursery. The pattern is a bit like a wave moving through a crowd at a stadium. People stand up, sit down, and stay in their seats while the wave travels along. In this galaxy, the gas and stars have their own orbits, and the spiral pattern can move through them. As gas gets squeezed, a new round of star formation can begin."
+    ],
+    "duration": 64.842667
   },
   {
     "name": "Phantom Galaxy",
@@ -588,7 +668,11 @@ const objects = [
       "Follow those threads inward and they seem to fall away. There’s so little gas near the center that we get a clear look at a tightly packed cluster of stars."
     ],
     "alt": "Delicate threads of dust wind into a bright, exposed central cluster in a face-on spiral.",
-    "duration": 20.52
+    "narration": [
+      "A lucky accident of geography makes this one of the best places to study a spiral. The disk faces almost straight toward us. Imagine trying to map the streets of a city by looking through a window at ground level. Then imagine getting to fly over it. That’s the advantage we have here, and it’s a view we can never get of our own Milky Way from Earth.",
+      "Astronomers have studied a whole collection of nearby galaxies this way. They can lay a map of cold gas over a picture of warm dust, then compare both with the places where young stars shine. Where do the three maps line up? Where do they differ? The answers help us piece together how long a cloud takes to turn into a cluster of stars, and what happens to the leftover material."
+    ],
+    "duration": 64.842667
   },
   {
     "name": "Sombrero Galaxy",
@@ -615,7 +699,7 @@ const objects = [
         "date": "2 October 2004"
       }
     ],
-    "reading": null,
+    "reading": "https://science.nasa.gov/asset/hubble/sombrero-galaxy/",
     "kind": "Spiral galaxy",
     "title": "One hat, two very different brims",
     "story": [
@@ -623,7 +707,11 @@ const objects = [
       "Look closely and that neat ring turns out to be lumpy. Mid-infrared light reveals little concentrations of dust all the way around the rim."
     ],
     "alt": "A nearly edge-on disk with a bright central bulge and an outer ring that changes dramatically between wavelengths.",
-    "duration": 21.458667
+    "narration": [
+      "Now step back and compare the centers in the two pictures. Hubble sees an enormous, rounded glow from all those stars. In the mid-infrared view, much of that glow falls away and the little central core stands out. It’s like turning down one instrument in an orchestra so you can pick out another.",
+      "With so many clumps of dust around the edge, you might expect the Sombrero to be bursting with brand new stars. Astronomers checked. Add up all the new stars made in its rings over a typical year and you get less than the mass of our Sun. Our Milky Way manages roughly twice the Sun’s mass in a year. So we have a puzzle worth thinking about. What else does a galaxy need, besides a good supply of dusty material, to get the business of making stars going?"
+    ],
+    "duration": 66.421333
   },
   {
     "name": "Cigar Galaxy",
@@ -649,7 +737,11 @@ const objects = [
       "Deep inside, stars are being born at a furious pace. Winds from massive young stars and the explosions that end their lives help drive gas right out of the galaxy."
     ],
     "alt": "Red filaments stream above and below a bright, narrow band of stars.",
-    "duration": 21.096
+    "narration": [
+      "Try turning the picture so the bright strip of stars runs straight across your screen. Now notice which way the red material is going. Much of it streams up and down, away from the flat disk. There’s less material in the way in those directions, so the hot gas has an easier route out.",
+      "Think about what’s hitching a ride on that wind. Inside stars, lighter elements can be cooked into heavier ones. When massive stars explode, some of those ingredients get scattered into the surrounding gas. A galactic wind can carry them even farther, out into the space between galaxies. So the next time you see those bright red streamers, imagine a delivery system on a truly enormous scale. A galaxy can change the chemistry of a neighborhood far beyond the stars that mark its visible edge."
+    ],
+    "duration": 69.935333
   },
   {
     "name": "Centaurus A",
@@ -667,7 +759,7 @@ const objects = [
         "date": "16 June 2011"
       }
     ],
-    "reading": null,
+    "reading": "https://science.nasa.gov/asset/hubble/active-galaxy-centaurus-a/",
     "kind": "Active galaxy",
     "title": "How to see through a dust storm",
     "story": [
@@ -675,7 +767,11 @@ const objects = [
       "Hubble tried three. Visible light outlines the dark lanes, ultraviolet light picks out young stars, and near-infrared light brings out details tucked behind the dust. This portrait combines all three."
     ],
     "alt": "Dark branching lanes cross a golden glow, with blue young stars and pink pockets of gas along the edges.",
-    "duration": 22.269333
+    "narration": [
+      "Follow the dark band from one side of the frame to the other. See how it twists? Astronomers think that warped disk is a souvenir of a collision. A galaxy rich in gas and dust appears to have merged with a much larger galaxy full of older stars. The two ingredients still look strikingly different in this portrait.",
+      "And there’s something else going on behind that curtain. A supermassive black hole sits deep in the center. As material swirls toward it, some of the energy released helps launch two enormous jets of particles in opposite directions. To see just how far those jets reach, astronomers turn to telescopes that detect radio waves. Hubble gives us a close look at the dusty neighborhood where the action starts. Radio telescopes show us how that action reaches far beyond the galaxy itself."
+    ],
+    "duration": 73.284667
   },
   {
     "name": "Antennae Galaxies",
@@ -693,7 +789,7 @@ const objects = [
         "date": "11 November 2013"
       }
     ],
-    "reading": null,
+    "reading": "https://science.nasa.gov/missions/hubble/antennae-galaxies/",
     "kind": "Colliding galaxies",
     "title": "When two galaxies meet",
     "story": [
@@ -701,7 +797,11 @@ const objects = [
       "Stars are so far apart that most sail right past one another. Gas clouds have a much harder time slipping through. When they collide and squeeze together, whole clusters of new stars can form."
     ],
     "alt": "Two glowing cores sit inside tangled blue arcs and pink star-forming clouds.",
-    "duration": 23.144
+    "narration": [
+      "You might be wondering where the antennae are. Hubble has zoomed in so close to the busy middle of this encounter that the features behind the name stretch right out of view. In a wider picture, two long, slender tails curve away from the pair like the feelers of an insect. Gravity pulled those streams of stars out of the original galaxies.",
+      "Come back to the close-up and look for the tiny blue knots scattered around the golden centers. Some of those specks are entire clusters of young stars. Many of the clusters will gradually come apart, and the stars will spread through the galaxy that’s taking shape here. Long after the tails have faded, some of those stars will still be shining. We’re catching a remarkably messy moment in the making of what may someday be one smooth, quiet galaxy."
+    ],
+    "duration": 70.218667
   },
   {
     "name": "Penguin and Egg",
@@ -727,7 +827,11 @@ const objects = [
       "Their first encounter happened tens of millions of years ago. The faint blue arch between them still traces their gravitational dance."
     ],
     "alt": "A distorted galaxy shaped like a bird leans toward a smooth oval companion.",
-    "duration": 20.861333
+    "narration": [
+      "If you had to guess which of these two galaxies has more mass, which would you pick? The Penguin stretches right across the picture. The Egg looks so small and tidy alongside it. Yet astronomers think the two weigh about the same. The Egg packs a great many old stars into a surprisingly compact space, with very little loose gas and dust.",
+      "The Penguin had plenty of both. As the galaxies swept past each other, gas clouds in the Penguin were squeezed together and new stars began to shine. See if you can trace the dark line of dust from the tip of the beak all the way down toward the tail. You’re following material that once curled around the center of a spiral. It took the gravity of an entire galaxy to draw that bird across the sky."
+    ],
+    "duration": 65.930667
   },
   {
     "name": "Stephan’s Quintet",
@@ -762,7 +866,11 @@ const objects = [
       "The other four really are neighbors. Their gravity pulls long tails of stars and gas into space, and one galaxy is plowing through the group fast enough to create a huge shock wave."
     ],
     "alt": "Five galaxies appear close together. Long tails and bright shock fronts surround the central group.",
-    "duration": 23.250667
+    "narration": [
+      "How can we tell which galaxy is the odd one out? Start by looking at how much detail you can pick out in each one. In the closer galaxy, individual stars are easier to make out. In the distant group, much of that light blends together. Then astronomers can spread the light into a spectrum and measure how far familiar patterns have shifted toward the red.",
+      "Now switch between the two telescope views. In Hubble’s picture, look for blue knots of young stars. In Webb’s, look for the sweeping red and gold features around the central pair. Some of that glow marks gas heated by an enormous collision. To put together the full Webb panorama, the team combined nearly a thousand separate image files. Quite a bit of work for what looks at first glance like a family snapshot!"
+    ],
+    "duration": 69.792
   },
   {
     "name": "Abell 2218",
@@ -780,7 +888,7 @@ const objects = [
         "date": "24 July 2008"
       }
     ],
-    "reading": null,
+    "reading": "https://science.nasa.gov/missions/hubble/hubble-views-distant-galaxies-through-a-cosmic-lens/",
     "kind": "Galaxy cluster",
     "title": "A telescope built by gravity",
     "story": [
@@ -788,7 +896,11 @@ const objects = [
       "The mass of this cluster bends the paths of passing light. Sometimes light from a single galaxy reaches us along several different routes. Can you spot two arcs that look like twins?"
     ],
     "alt": "Thin blue and orange arcs bend around a crowded field of golden galaxies.",
-    "duration": 22.504
+    "narration": [
+      "Imagine that you know the shape of a picture on a wall, but you’re looking at it through a very uneven piece of glass. The picture bends here, stretches there, and might even appear twice. If you mapped all those distortions carefully, you could work out quite a bit about the shape of the glass itself.",
+      "Astronomers play a similar game with this cluster. By measuring where the arcs appear and how tightly they curve, they can reconstruct where the mass in the cluster must be. Then they compare that map with the galaxies they can actually see. Much of the matter making the light bend gives off no light of its own. So those little slivers of distant galaxies do double duty. They help us explore the faraway universe and map the invisible dark matter right here in front of it."
+    ],
+    "duration": 67.424
   },
   {
     "name": "MACS J0416",
@@ -814,7 +926,11 @@ const objects = [
       "The cluster’s light has been traveling for over four billion years. When it set out, our own solar system was still young."
     ],
     "alt": "Blue, white and orange galaxies fill the field, with long arcs of magnified light threaded between them.",
-    "duration": 20.584
+    "narration": [
+      "Take a moment to find a little blue galaxy and a much redder one. You might be tempted to put the red one farther away, and often you’d be right. As light travels through the expanding universe, its waves get stretched. Light that began its journey in a color our eyes can see may arrive as infrared light billions of years later.",
+      "There’s a catch, though. Dust can also make a galaxy look red by getting in the way of the bluer light. That’s where having so many different wavelengths comes in handy. Astronomers can compare how bright a galaxy looks through one filter after another and test both possibilities. And thanks to the extra magnification from this cluster, they’ve even managed to pick out individual stars in galaxies far behind it. Imagine finding one star in all that glitter."
+    ],
+    "duration": 67.466667
   },
   {
     "name": "Webb’s First Deep Field",
@@ -840,6 +956,10 @@ const objects = [
       "Find the orange arcs near the center. A massive cluster has bent and magnified light from galaxies even farther away. Imagine what’s hiding behind the next grain of sand."
     ],
     "alt": "Thousands of galaxies surround the lensing cluster SMACS 0723. Bright orange arcs curl around its central galaxies.",
-    "duration": 24.189333
+    "narration": [
+      "Before we head home, try one last challenge. Find the bright, pale galaxy near the center and look for the curved orange streaks on either side. Some of those arcs contain two views of the same galaxy, flipped like reflections in a mirror. See if you can pick out a bright core and then find its twin farther along the curve.",
+      "Now look for a bright point with long spikes. That’s likely a star much closer to home, in our own Milky Way. In the very same patch of sky, we have a nearby star, a cluster whose light set out billions of years ago, and galaxies from even earlier chapters of the universe. The next time you’re outside at night, hold up your hand and pick an empty spot between two stars. After this journey, how empty does it look to you now?"
+    ],
+    "duration": 69.493333
   }
 ];

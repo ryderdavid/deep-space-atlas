@@ -13,7 +13,11 @@ with sync_playwright() as p:
  t.screenshot(path='/tmp/deep-final.png',full_page=True)
  print('First slide',t.title(),t.evaluate('document.body.scrollHeight'),flush=True)
  t.click('#listen');t.wait_for_function('audio.currentTime > .15')
- t.click('#listen');assert t.evaluate('audio.paused')
+ t.click('#readAlong');assert t.evaluate('!audio.paused')
+ assert t.locator('#scriptText p').count()==4
+ t.click('#scriptPlay');assert t.evaluate('audio.paused')
+ t.click('#scriptSeek');t.wait_for_function('audio.currentTime>20')
+ t.keyboard.press('Escape')
  t.click('#seek');t.wait_for_function('audio.currentTime>5')
  t.click('#auto');t.evaluate('audio.currentTime=audio.duration-.2')
  t.wait_for_function('document.querySelector("h1").textContent==="Pillars of Creation" && !audio.paused')
@@ -40,8 +44,13 @@ with sync_playwright() as p:
  print('Playback, seeking, autoplay transition, search, details, navigation and final stop passed',flush=True)
  for i in range(30):
   t.evaluate('i=>go(i,false)',i)
-  t.wait_for_function('photo.complete && photo.naturalWidth>1000 && audio.readyState>=1 && audio.duration>12 && Math.abs(audio.duration-objects[index].duration)<0.3')
-  assert t.evaluate("i=>index===i",i)
+  t.wait_for_function('photo.complete && photo.naturalWidth>1000 && audio.readyState>=1 && audio.duration>=60 && Math.abs(audio.duration-objects[index].duration)<0.3')
+  assert t.evaluate("i=>index===i && objects[i].narration.length===2",i)
+  t.click('#listen');t.wait_for_function('audio.currentTime>.1')
+  t.evaluate('audio.currentTime=60');t.wait_for_function('audio.currentTime>60.05')
+  t.click('#listen')
+  t.click('#readAlong');assert len(t.inner_text('#scriptText').split())>160
+  t.keyboard.press('Escape')
   if t.locator('#lenses button').count()==2:
    t.click('#lenses button:last-child')
    t.wait_for_function('photo.complete && photo.naturalWidth>1000 && photo.src.includes(current().code)')
